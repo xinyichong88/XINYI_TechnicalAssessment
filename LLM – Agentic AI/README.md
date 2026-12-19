@@ -31,3 +31,15 @@ This process should be applied in the company as it is vital to have human parti
 
 ## Testing and Continuous Improvement
 The company should evaluate the system before and after deployment and continuously make improvement. Apart from that, evaluation should be done to check whether the agent retrieves correct information, testing whether any invalid purchase orders are blocked and use in different test scenarios such as discontinued products or insufficient warehouse stock. Performance is also monitored and update validation rules when necessary.
+
+# System Architecture Diagram
+![Proposed System Architecture](SystemArchitecture.drawio.png)
+
+# Conclusion
+It is important to have harness engineering together with safety and reliability mechanisms to develop a production-ready AI agent. These allows AI agent to follow clear instructions, retrieve accurate information or data and operates within authorized boundaries. In addition, backend validation, human approval and continuous monitoring is required as it can reduce the risk of incorrect recommendations and help in monitoring suspicious activities. Therefore, the retail chain can improve the accuracy, security and reliability of AI-driven inventory management process.
+
+# References
+Anthropic. (2025, September 29). Effective context engineering for AI agents. Anthropic. AnthropicAI. https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+Chen, D. S. (2026, March 5). What is harness engineering? The discipline that makes AI agents reliable. Harness Engineering. https://harness-engineering.ai/blog/what-is-harness-engineering/
+Noble, J. (2026, April 28). Context engineering. Ibm.Com. https://www.ibm.com/think/topics/context-engineering
+Stryker, C. (2025, July 8). What is human-in-the-Loop? Ibm.Com. https://www.ibm.com/think/topics/human-in-the-loop
