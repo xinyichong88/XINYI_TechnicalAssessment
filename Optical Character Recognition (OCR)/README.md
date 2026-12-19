@@ -1,34 +1,29 @@
 # Optical Character Recognition (OCR)
 
 ## Objective
-Extract the deposit amount [ocr1=RM60.00, Eng] [ ocr2=RM1,000.00, Malay]
+Extract the deposit amount [ocr1=RM60.00, Eng] [ocr2=RM1,000.00, Malay]
 
 ## Approach
 1. Imports and Setup
-
 - OpenCV (cv2) handles image processing, re handles pattern matching, matplotlib shows the cropped image and easyocr reads the text
 - orc model loads at the start as loading is slow
 - keywords are the words the most likely appear in the receipt near the total amount
 
 2. Image processing
-
 - grayscale removes colour, resize x3 to make small digits larger
 - CLACHE improve contrast, blur and addWeighted is an unsharp mask that sharpens the text edges
 
 3. Amount pattern and remove prefix
-
 - if text starts with "RM", drop the RM
 - assume first 2 characters are a misread and drop them, keep result if is valid above 0
 - if fails, remove leading non-digit characters
 
 4. Read image, find and crop keywords
-
 - return each text with box position and confidence score
 - crop is enlarged x2, max & min stop the crop from exceeding the image
 - limit the character of the OCR to prevent random letters
 
 5. Format the keywords
-
 - sort and join in one string, remove spaces when necessary
 - remove the prefix and check the proper amount
 - converts text to number and average confidence is shown
